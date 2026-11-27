@@ -9,10 +9,26 @@
     "url": "git+https://github.com/postqued/postqued-agent.git",
     "directory": "agent-plugin"
   },
-  "files": ["skills", "README.md", "LICENSE", "plugin.json", "mcp.json", "openclaw.plugin.json"],
+  "files": [
+    "skills",
+    "README.md",
+    "LICENSE",
+    "plugin.json",
+    "mcp.json",
+    "openclaw.plugin.json"
+  ],
   "openclaw": {
-    "compat": { "pluginApi": ">=2026.9.5" },
-    "install": { "clawhubSpec": "clawhub:postqued", "defaultChoice": "clawhub", "localPath": "." }
+    "compat": {
+      "pluginApi": ">=2026.9.5"
+    },
+    "build": {
+      "openclawVersion": "2026.9.5"
+    },
+    "install": {
+      "clawhubSpec": "clawhub:postqued",
+      "defaultChoice": "clawhub",
+      "localPath": "."
+    }
   },
   "scripts": {
     "prepublishOnly": "node -e \"throw new Error('Postqued ships through ClawHub and agent plugin catalogs, not the npm registry')\""
