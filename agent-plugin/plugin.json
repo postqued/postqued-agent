@@ -1,0 +1,23 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "postqued",
+  "version": "1.0.0",
+  "description": "Plan, approve, schedule, publish, and analyze social media on TikTok, Instagram, LinkedIn, YouTube, X, Facebook, Threads, Pinterest, Bluesky, and Mastodon through Postqued's hosted MCP server.",
+  "author": {
+    "name": "Postqued",
+    "url": "https://postqued.com"
+  },
+  "homepage": "https://postqued.com/mcp",
+  "repository": "https://github.com/postqued/postqued-agent",
+  "license": "MIT",
+  "keywords": ["postqued", "social-media", "scheduling", "publishing", "mcp"],
+  "extensions": {
+    "com.nousresearch.hermes": {
+      "servers": {
+        "postqued": {
+          "trust": "untrusted"
+        }
+      }
+    }
+  }
+}

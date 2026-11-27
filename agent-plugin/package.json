@@ -1,0 +1,20 @@
+{
+  "name": "postqued",
+  "version": "1.0.0",
+  "description": "Plan, schedule, publish, and analyze social media through Postqued's hosted MCP server. Skill and MCP server declaration; no runtime code.",
+  "license": "MIT",
+  "homepage": "https://postqued.com/mcp",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/postqued/postqued-agent.git",
+    "directory": "agent-plugin"
+  },
+  "files": ["skills", "README.md", "LICENSE", "plugin.json", "mcp.json", "openclaw.plugin.json"],
+  "openclaw": {
+    "compat": { "pluginApi": ">=2026.9.5" },
+    "install": { "clawhubSpec": "clawhub:postqued", "defaultChoice": "clawhub", "localPath": "." }
+  },
+  "scripts": {
+    "prepublishOnly": "node -e \"throw new Error('Postqued ships through ClawHub and agent plugin catalogs, not the npm registry')\""
+  }
+}
