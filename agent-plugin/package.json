@@ -15,14 +15,12 @@
     "LICENSE",
     "plugin.json",
     "mcp.json",
-    "openclaw.plugin.json"
+    ".mcp.json",
+    ".claude-plugin"
   ],
   "openclaw": {
     "compat": {
       "pluginApi": ">=2026.9.5"
-    },
-    "build": {
-      "openclawVersion": "2026.9.5"
     },
     "install": {
       "clawhubSpec": "clawhub:postqued",
